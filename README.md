@@ -1,17 +1,20 @@
 <div align="center">
 
+<!-- Clean Dark-Theme Hero Banner -->
+<div align="center">
+
 <h1>Hi there, I'm Manoj Devram Mali 👋</h1>
 
-<p>
-  <strong>Technical Team Lead @ ESDS Software Solution Ltd.</strong> • Enterprise & AI Solutions Architect
-</p>
+<h3>Technical Team Lead @ ESDS Software Solution Ltd. • Enterprise &amp; AI Solutions Architect</h3>
 
 <p>
   <em>Architecting scalable enterprise platforms, multilingual voice-AI agents, and sovereign self-hosted cloud ecosystems.</em>
 </p>
 
+<br/>
+
 <p>
-  <a href="https://www.linkedin.com/in/manoj-mali-87bb3532/" target="_blank">
+  <a href="https://www.linkedin.com/in/manojmali9" target="_blank">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="mailto:manojmali9@gmail.com">
@@ -26,6 +29,7 @@
 </p>
 
 </div>
+
 
 ---
 
@@ -110,14 +114,13 @@ Filter my public projects directly by domain tags:
 
 <br/>
 
-<!-- Contribution Activity Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manojdmali&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
- -->
 </div>
+
+---
 
 <div align="center">
   <p><strong>Building something interesting in Enterprise AI, Voice Agents, or GovTech?</strong></p>
-  <a href="https://www.linkedin.com/in/manoj-mali-87bb3532/" target="_blank">
+  <a href="https://www.linkedin.com/in/manojmali9" target="_blank">
     <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
 </div>
