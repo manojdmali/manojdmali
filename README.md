@@ -110,9 +110,9 @@ Filter my public projects directly by domain tags:
 
 <br/>
 
-<!-- Contribution Activity Graph -->
+<!-- Contribution Activity Graph
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=manojdmali&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
-
+ -->
 </div>
 
 <div align="center">
